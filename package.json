@@ -1,0 +1,16 @@
+{
+  "name": "teamflow",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A production-style full-stack team and project management application built with React, Node.js, Express, PostgreSQL, and AWS.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
